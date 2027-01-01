@@ -1,5 +1,8 @@
-*.exe
-*.msi
+/target/
+/0.6.*/
+/snaptr.exe
+/SnapTr-Setup.exe
+/SnapTr.cer
 *.log
 Thumbs.db
 Desktop.ini

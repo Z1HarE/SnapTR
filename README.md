@@ -2,9 +2,11 @@
 
 SnapTr recognizes text in a selected screen region and displays its translation in a separate window above other apps.
 
+**Version 1.0.0**
+
 ## Installation
 
-Download [SnapTr-Setup.exe from the SnapTr website](https://z1hare.github.io/snaptr-website/downloads/SnapTr-Setup.exe), run it, and follow the installer steps. Launch SnapTr from the Start menu or desktop shortcut. The app runs in the Windows notification area; if its icon is not visible, check the hidden-icons menu.
+Download `SnapTr-Setup.exe` from the [SnapTr website](https://z1hare.github.io/snaptr-website/), run it, and follow the installer steps. Launch SnapTr from the Start menu or desktop shortcut. The app runs in the Windows notification area; if its icon is not visible, check the hidden-icons menu.
 
 Windows OCR support for the language you want to recognize must be installed. An internet connection is required for translation.
 
