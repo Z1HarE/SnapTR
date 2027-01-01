@@ -1,0 +1,5 @@
+*.exe
+*.msi
+*.log
+Thumbs.db
+Desktop.ini
